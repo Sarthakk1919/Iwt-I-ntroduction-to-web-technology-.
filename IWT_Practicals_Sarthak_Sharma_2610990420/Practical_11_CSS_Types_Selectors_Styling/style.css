@@ -1,0 +1,29 @@
+/* External CSS Stylesheet for Experiment 11 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    color: #222;
+}
+
+header, footer {
+    background-color: #253f68;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.box {
+    background-color: #eef3fa;
+    padding: 15px;
+    border-left: 4px solid #253f68;
+    margin-top: 15px;
+}

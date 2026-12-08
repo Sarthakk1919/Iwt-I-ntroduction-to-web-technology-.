@@ -1,0 +1,36 @@
+===============================================================================
+EXPERIMENT 01: CLIENT-SERVER ARCHITECTURE AND HTTP REQUESTS / RESPONSES
+===============================================================================
+Note: This experiment focuses on network protocol inspection using Browser
+Developer Tools (Network Tab) rather than writing a standalone HTML/CSS file.
+
+-------------------------------------------------------------------------------
+1. CLIENT-SERVER COMMUNICATION FLOW
+-------------------------------------------------------------------------------
+[Client / Browser]  --->  HTTP Request (GET / POST)   --->  [Web Server]
+[Client / Browser]  <---  HTTP Response (200 OK / HTML) <--  [Web Server]
+
+-------------------------------------------------------------------------------
+2. BROWSER DEVELOPER TOOLS INSPECTION PROCEDURE
+-------------------------------------------------------------------------------
+Step 1: Launch a modern web browser (e.g., Google Chrome, Microsoft Edge).
+Step 2: Open Browser Developer Tools (F12 or Ctrl + Shift + I) and select the
+        'Network' tab.
+Step 3: Navigate to a target URL (e.g., https://www.google.com) and reload
+        the page (Ctrl + R) to capture live HTTP/HTTPS traffic.
+Step 4: Select the primary document request and inspect:
+        - General: Request URL, Request Method (GET), Status Code (200 OK)
+        - Response Headers: Content-Type (text/html), Server, Cache-Control
+        - Request Headers: User-Agent, Accept, Accept-Encoding
+
+-------------------------------------------------------------------------------
+3. SAMPLE HTTP REQUEST / RESPONSE HEADERS OBSERVED
+-------------------------------------------------------------------------------
+GET / HTTP/1.1
+Host: www.example.com
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
